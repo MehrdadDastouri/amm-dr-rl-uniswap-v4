@@ -1,5 +1,7 @@
 # Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms in Automated Market Makers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24700405.svg)](https://doi.org/10.5281/zenodo.24700405)
+
 [![Paper](https://img.shields.io/badge/Working%20Paper-PDF-b31b1b.svg)](paper/Dastouri_2026_AMM_DR_RL_Working_Paper.pdf)
 [![Monograph](https://img.shields.io/badge/Technical%20Monograph-73p%20PDF-1f3864.svg)](available upon request via email)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--7959--770X-A6CE39.svg)](https://orcid.org/0009-0003-7959-770X)

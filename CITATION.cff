@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-7959-770X"
 repository-code: "https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4"
 license: MIT
+doi: "10.5281/zenodo.24700405"
 version: "1.0.0"
 date-released: "2026-11-25"
 identifiers:
