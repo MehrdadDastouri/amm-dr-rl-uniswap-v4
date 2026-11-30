@@ -1,0 +1,34 @@
+{
+  "total_blocks_sampled": 28608,
+  "total_swaps": 31252,
+  "pools": {
+    "5bp": {
+      "swaps": 29517,
+      "retail_swaps": 20108,
+      "retail_swap_arrival_per_block": 0.7029,
+      "retail_vol_share_pct": 46.83,
+      "total_vol_usdc": 1596394718.09,
+      "retail_vol_usdc": 747521495.43,
+      "median_retail_swap_usdc": 2367.84,
+      "median_v_virt_usdc": 1395233426.12,
+      "retail_vol_per_block_usdc": 26129.81,
+      "v0_ratio": 1.8727910111012048e-05,
+      "mean_markout_60s_bps": -4.018
+    },
+    "30bp": {
+      "swaps": 1735,
+      "retail_swaps": 967,
+      "retail_swap_arrival_per_block": 0.0338,
+      "retail_vol_share_pct": 39.15,
+      "total_vol_usdc": 173251288.37,
+      "retail_vol_usdc": 67820607.37,
+      "median_retail_swap_usdc": 14463.5,
+      "median_v_virt_usdc": 959052209.07,
+      "retail_vol_per_block_usdc": 2370.69,
+      "v0_ratio": 2.4719058633170963e-06,
+      "mean_markout_60s_bps": -1.815
+    }
+  },
+  "implied_eta_raw_retail_vol": 960.0,
+  "implied_eta_liquidity_normalized": 810.0
+}

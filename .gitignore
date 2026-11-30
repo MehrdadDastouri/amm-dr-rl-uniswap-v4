@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+*.parquet
+*.zip
+data/
+checkpoints/
+.ipynb_checkpoints/
+paper/

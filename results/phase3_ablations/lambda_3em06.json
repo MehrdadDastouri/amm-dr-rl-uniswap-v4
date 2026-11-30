@@ -1,0 +1,9 @@
+{
+  "lambda": 3e-06,
+  "ID_NetPnL_pct": 0.3331,
+  "ID_MAFC_bps": 0.615,
+  "OOD_NetPnL_pct": 0.1682,
+  "OOD_NetLVR_pct": 0.1918,
+  "OOD_MAFC_bps": 0.911,
+  "OOD_MeanFee_bps": 16.51
+}

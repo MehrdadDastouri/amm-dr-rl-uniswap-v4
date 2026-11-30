@@ -1,0 +1,12 @@
+{
+  "eps_r_bps": 0.0,
+  "ID_NetPnL_pct": 0.3321,
+  "ID_NetLVR_pct": 0.0471,
+  "ID_MeanFee_bps": 13.49,
+  "OOD_NetPnL_pct": 0.1673,
+  "OOD_NetLVR_pct": 0.1934,
+  "OOD_MDD_pct": 0.0912,
+  "OOD_MeanFee_bps": 16.14,
+  "OOD_Sharpe": 5.75,
+  "Spoof_NetPnL_pct": 0.1684
+}

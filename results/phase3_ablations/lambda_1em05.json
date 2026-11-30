@@ -1,0 +1,10 @@
+{
+  "lambda": 1e-05,
+  "train_sec": 52.4,
+  "ID_NetPnL_pct": 0.3308,
+  "ID_MAFC_bps": 0.534,
+  "OOD_NetPnL_pct": 0.166,
+  "OOD_NetLVR_pct": 0.1929,
+  "OOD_MAFC_bps": 0.814,
+  "OOD_MeanFee_bps": 16.18
+}

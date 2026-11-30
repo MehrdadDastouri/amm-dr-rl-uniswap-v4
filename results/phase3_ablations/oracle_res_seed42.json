@@ -1,0 +1,21 @@
+{
+  "train_sec": 51.3,
+  "ID_Sep": {
+    "NetPnL_pct": 0.2861,
+    "NetLVR_pct": 0.0295,
+    "MDD_pct": 0.0015,
+    "MeanFee_bps": 15.13,
+    "RVRR_pct": 52.73,
+    "MAFC_bps": 1.316,
+    "Sharpe": 107.86
+  },
+  "OOD_Aug": {
+    "NetPnL_pct": 0.135,
+    "NetLVR_pct": 0.1691,
+    "MDD_pct": 0.0906,
+    "MeanFee_bps": 17.63,
+    "RVRR_pct": 45.44,
+    "MAFC_bps": 1.75,
+    "Sharpe": 4.73
+  }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or working paper in your research, please cite it as below."
+type: software
+title: "Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers"
+authors:
+  - family-names: "Dastouri"
+    given-names: "Mehrdad"
+    orcid: "[https://orcid.org/0009-0003-7959-770X](https://orcid.org/0009-0003-7959-770X)"
+    email: "s.dastouri@alumni.sbu.ac.ir"
+repository-code: "[https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4](https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4)"
+license: MIT
+date-released: 2026-11-25
+identifiers:
+  - type: url
+    value: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523"
+    description: "SSRN Working Paper No. 7755523"
